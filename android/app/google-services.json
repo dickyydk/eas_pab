@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "34729257603",
+    "project_id": "easpab",
+    "storage_bucket": "easpab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:34729257603:android:4d42b13960032ebbe009b6",
+        "android_client_info": {
+          "package_name": "com.example.eas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAg5x0cAzpzmvK_0GbVMOcb1rGhIVgIq-o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
